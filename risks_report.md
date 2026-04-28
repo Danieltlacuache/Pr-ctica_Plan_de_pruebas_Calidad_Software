@@ -29,5 +29,4 @@ Para mitigar el riesgo de falsos positivos, se implementará un **Modo Shadow (S
 El *Data Leakage* es un riesgo crítico en Calidad de Software de IA. Se han establecido pruebas unitarias automatizadas que verifican que los datos del conjunto de prueba (*Test Set*) nunca hayan sido vistos por el modelo durante la fase de ajuste de hiperparámetros.
 
 ---
-**Fecha de última revisión:** 24 de mayo de 2024
 **Responsable de Calidad:** Equipo de QA & Data Engineering
